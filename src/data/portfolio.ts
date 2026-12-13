@@ -71,9 +71,8 @@ export const projects: Project[] = [
   },
   {
     title: "Fokus Klaue Store",
-    description:
-      "An online store for farmers and hoof care professionals, offering everything from everyday hoof care supplies to Kiwibox trimming chutes.",
-    tags: ["Shopify", "Liquid", "Dawn", "Metafields", "B2B", "B2C"],
+    description: "An online store for farmers and hoof care professionals, offering everything from everyday hoof care supplies to Kiwibox trimming chutes.",
+    tags: ["Shopify", "Liquid", "B2B", "B2C"],
     href: "https://fokus-klaue.de/",
     linkEnabled: true,
     linkLabel: "View store",
