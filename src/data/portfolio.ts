@@ -72,7 +72,7 @@ export const projects: Project[] = [
   {
     title: "Fokus Klaue Store",
     description:
-      "I built a hoof care store for retail and business customers. I added business registration, tailored menus and pricing, and used Shopify metafields to display equipment specifications.",
+      "An online store for farmers and hoof care professionals, offering everything from everyday hoof care supplies to Kiwibox trimming chutes.",
     tags: ["Shopify", "Liquid", "Dawn", "Metafields", "B2B", "B2C"],
     href: "https://fokus-klaue.de/",
     linkEnabled: true,
