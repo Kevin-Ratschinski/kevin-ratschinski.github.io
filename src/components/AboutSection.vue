@@ -1,7 +1,8 @@
 <script setup lang="ts">
 const paragraphs: string[] = [
-  "I’m a software engineer working across game development, practical AI, and internal tools. I enjoy turning complex requirements into software that is straightforward to use and easy to build on.",
+  "I’m a software engineer working across game development, practical AI, internal tools, and e-commerce. I enjoy turning complex requirements into software that is straightforward to use and easy to build on.",
   "When building business applications or AI integrations, I start with how people work: what slows them down, which tasks repeat, and where better tools can help. From local language models to approval workflows, I focus on solutions that fit into everyday work.",
+  "I also take care of the technical side of Shopify stores. I work with businesses to understand how they sell, then build product pages and theme features their teams can maintain as the catalog grows.",
   "Game development brings out my creative side. I enjoy turning ideas into playable experiences and building reusable foundations for new games. Across everything I build, I care about clear code, maintainability, and room to keep improving.",
 ];
 </script>
@@ -21,7 +22,7 @@ const paragraphs: string[] = [
 
         <p>
           <a href="mailto:kevin.ratschinski@gmail.com" class="font-medium text-(--color-accent) underline-offset-4 hover:underline"> Let's talk </a>
-          about practical AI, games, or something you’d like to build.
+          about your Shopify store, a game, or a software project you have in mind.
         </p>
       </div>
     </div>

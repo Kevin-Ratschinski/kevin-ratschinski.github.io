@@ -7,7 +7,7 @@ import { strengths } from "../data/portfolio";
     <p class="font-mono text-sm text-(--color-accent)">01 | Focus</p>
     <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">What I do</h2>
 
-    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-12 grid gap-6 sm:grid-cols-2">
       <article
         v-for="strength in strengths"
         v-reveal

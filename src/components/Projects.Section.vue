@@ -28,6 +28,9 @@ import { projects } from "../data/portfolio";
             {{ project.title }}
           </h3>
           <p class="mt-2 text-sm leading-relaxed text-gray-400">{{ project.description }}</p>
+          <span v-if="project.linkEnabled && project.linkLabel" class="mt-4 inline-block text-sm font-medium text-(--color-accent) group-hover:underline">
+            {{ project.linkLabel }} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span>
+          </span>
         </div>
 
         <ul class="mt-6 flex flex-wrap gap-2">

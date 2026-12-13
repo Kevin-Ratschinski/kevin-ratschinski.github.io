@@ -16,15 +16,16 @@ export interface Project {
   href: string;
   /** Set to true to turn the project card into a link using href. */
   linkEnabled?: boolean;
+  linkLabel?: string;
 }
 
 export interface TechItem {
   label: string;
 }
 
-export const typingWords: string[] = ["TypeScript", "Python", "Go", "Docker", "PixiJS", "Vite", "Godot", "vLLM"];
+export const typingWords: string[] = ["TypeScript", "Python", "Go", "Docker", "PixiJS", "Vite", "Godot", "vLLM", "Shopify"];
 
-export const tagline: string = "Software Engineer | Love for Code, Games, and Creative Challenges";
+export const tagline: string = "Software Engineer | Building Games, AI Solutions & E-Commerce Experiences";
 
 export const strengths: Strength[] = [
   {
@@ -45,6 +46,12 @@ export const strengths: Strength[] = [
       "I transform everyday business challenges into intuitive, purpose-built applications. From access management and visitor registration to custom kiosk experiences, I build seamless solutions across frontend, backend, and database - designed around the people who use them.",
     tags: ["TypeScript", "React", "Vue", "Node.js", "PostgreSQL", "Electron"],
   },
+  {
+    title: "Shopify & E-Commerce",
+    description:
+      "I build Shopify stores from setup to launch. I customize themes, organize product catalogs, and adapt navigation, pricing, and registration for retail and business customers.",
+    tags: ["Shopify", "Liquid", "B2B", "B2C"],
+  },
 ];
 
 export const projects: Project[] = [
@@ -61,6 +68,15 @@ export const projects: Project[] = [
     tags: ["TypeScript", "PixiJS", "Java"],
     href: "",
     linkEnabled: false,
+  },
+  {
+    title: "Fokus Klaue Store",
+    description:
+      "I built a hoof care store for retail and business customers. I added business registration, tailored menus and pricing, and used Shopify metafields to display equipment specifications.",
+    tags: ["Shopify", "Liquid", "Dawn", "Metafields", "B2B", "B2C"],
+    href: "https://fokus-klaue.de/",
+    linkEnabled: true,
+    linkLabel: "View store",
   },
   {
     title: "Access & Approval Management",
@@ -129,4 +145,6 @@ export const techStack: TechItem[] = [
   { label: "llama.cpp" },
   { label: "LiteLLM" },
   { label: "Grafana" },
+  { label: "Shopify" },
+  { label: "Liquid" },
 ];
